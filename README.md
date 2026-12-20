@@ -11,7 +11,9 @@ Everyone listed here has shipped work in an [esploro-group](https://github.com/e
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/timothyanderson096-ocdealcheck.png?size=96" width="40" height="40" alt="timothyanderson096-ocdealcheck"> | [Timothy Anderson](people/timothyanderson096-ocdealcheck.md) · [@timothyanderson096-ocdealcheck](https://github.com/timothyanderson096-ocdealcheck) | Python debugging, regression testing and independent review of AI-generated code | **Available now** · contract, consulting · remote | Python, debugging, regression testing, code review, data validation, forecast metrics | [2](https://github.com/search?q=org%3Aesploro-group+is%3Apr+is%3Amerged+author%3Atimothyanderson096-ocdealcheck&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
