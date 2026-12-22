@@ -17,6 +17,8 @@ I build and maintain backend services, REST and WebSocket APIs, and full-stack w
 
 ## Proof of work
 
+- [Closegate in-process ToolGate, Python HTTP client, and latency benchmark](https://github.com/esploro-group/closegate/pull/122) (merged in `esploro-group/closegate`)
+- [Closegate offline event-contract MCP tool-gate hook and e2e suite](https://github.com/esploro-group/closegate/pull/121) (merged in `esploro-group/closegate`)
 - [Regulus Python ADK kill-switch halt fix and regression test](https://github.com/esploro-group/regulus/pull/166) (merged in `esploro-group/regulus`)
 - [JSON output compatibility skill for coding agents](https://github.com/metraflaxtech-png/agent-toolbelt/pull/123) (merged in `metraflaxtech-png/agent-toolbelt`)
 - [Strict token ID input parser fix](https://github.com/danielharderpi-png/tokenjinn/pull/4) (merged in `danielharderpi-png/tokenjinn`)
