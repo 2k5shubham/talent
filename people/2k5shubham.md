@@ -8,7 +8,7 @@ work_mode: remote
 location: Mathura, UP, India
 timezone: UTC+5:30
 areas: MCP, AI Agents, Python, TypeScript, NestJS, SQLite, Testing, Docker
-links: https://www.shubhamchaudhary.work/, https://www.linkedin.com/in/shubham2k5, https://github.com/2k5shubham
+links: https://www.shubhamchaudhary.work, https://www.linkedin.com/in/shubham2k5, https://github.com/2k5shubham
 ---
 
 ## What I can do for you
